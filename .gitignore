@@ -1,0 +1,10 @@
+.env*
+.venv/
+.streamlit/secrets.toml
+data/
+*.pdf
+*.db*
+*.sqlite*
+__pycache__/
+*.bak
+.DS_Store
